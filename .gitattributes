@@ -1,0 +1,31 @@
+# Normalize text files across Windows/macOS/Linux.
+* text=auto
+
+# Python and project text files
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+*.toml text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.env text eol=lf
+.env.example text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+
+# Binary/data artifacts
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.pdf binary
+*.parquet binary
+*.feather binary
+*.h5 binary
+*.hdf5 binary
+*.pkl binary
+*.pickle binary

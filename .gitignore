@@ -1,0 +1,53 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments and local tooling
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+loader.env
+.python-version
+
+# IDE/editor and local agent state
+.vscode/
+.idea/
+.agents/
+.claude/
+.codex/
+
+# OS noise
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Market data and generated outputs
+data/
+reports/
+*.parquet
+*.feather
+*.h5
+*.hdf5
+
+# Generated root-level reports/artifacts
+reports*.csv
+reports*.png
+report*.csv
+report*.png
+monthly_table.csv
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+~$*
